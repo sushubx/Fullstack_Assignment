@@ -1,0 +1,187 @@
+/* ===========================================
+   Cit-E Cycling - "Track & Scoreboard" theme
+   Loaded on every page, alongside Bootstrap.
+   =========================================== */
+
+:root {
+  --track-asphalt: #1c1f26;   /* near-black, velodrome tarmac */
+  --track-asphalt-light: #262a33;
+  --track-line: #f4c430;      /* painted measurement-line yellow */
+  --track-line-dark: #d6a90f;
+  --jersey-red: #d7263d;      /* race-leader red - sparing use */
+  --chalk-white: #f5f4f0;     /* page background */
+  --graphite: #3a3f47;        /* body text */
+}
+
+body {
+  background-color: var(--chalk-white);
+  color: var(--graphite);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+h1, h2, h3, h4, .navbar-brand {
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--track-asphalt);
+}
+
+/* recurring "measurement line" rule, used at the top of every page */
+.cit-e-stripe {
+  height: 5px;
+  background-color: var(--track-line);
+}
+
+/* navbar - dark track asphalt */
+.navbar.cit-e-navbar {
+  background-color: var(--track-asphalt);
+  border-bottom: 3px solid var(--track-line);
+}
+.navbar.cit-e-navbar .navbar-brand {
+  font-size: 1.5rem;
+  color: var(--track-line);
+  text-transform: uppercase;
+}
+.navbar.cit-e-navbar a.nav-link,
+.navbar.cit-e-navbar .navbar-text {
+  color: var(--chalk-white) !important;
+}
+
+/* cards sit like pale scoreboard panels against the dark shell */
+.card {
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+}
+.card-header.cit-e-header {
+  background-color: var(--track-asphalt);
+  color: var(--track-line);
+  border-radius: 0.5rem 0.5rem 0 0 !important;
+  font-family: 'Rajdhani', sans-serif;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+}
+
+/* buttons */
+.btn-primary {
+  background-color: var(--track-line);
+  border-color: var(--track-line);
+  color: var(--track-asphalt);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.btn-primary:hover, .btn-primary:focus {
+  background-color: var(--track-line-dark);
+  border-color: var(--track-line-dark);
+  color: var(--track-asphalt);
+}
+
+.btn-outline-secondary {
+  color: var(--track-asphalt);
+  border-color: var(--track-asphalt);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+.btn-outline-secondary:hover {
+  background-color: var(--track-asphalt);
+  border-color: var(--track-asphalt);
+  color: var(--chalk-white);
+}
+
+.btn-danger {
+  background-color: var(--jersey-red);
+  border-color: var(--jersey-red);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+}
+
+/* table header - dark, like a scoreboard header bar */
+.table thead {
+  background-color: var(--track-asphalt);
+}
+.table thead th {
+  color: var(--track-line);
+  border-color: var(--track-asphalt);
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+/* signature detail: numeric performance data rendered like a bike computer readout */
+.scoreboard-figure {
+  font-family: 'JetBrains Mono', 'Roboto Mono', monospace;
+  font-weight: 600;
+  color: var(--track-asphalt);
+}
+td.scoreboard-figure {
+  text-align: right;
+}
+
+/* alerts keep bootstrap layout but pick up theme colors */
+.alert-success {
+  background-color: #eafaf0;
+  border-color: var(--track-line);
+  color: var(--track-asphalt);
+}
+.alert-danger {
+  background-color: #fdecee;
+  border-color: var(--jersey-red);
+  color: var(--jersey-red);
+}
+
+/* extra spacing size, bootstrap only goes up to py-5 */
+@media (min-width: 768px) {
+  .py-md-6 {
+    padding-top: 5rem !important;
+    padding-bottom: 5rem !important;
+  }
+}
+
+.cit-e-hero {
+  position: relative;
+  background-image: url('bg.jpg');
+  background-size: cover;
+  background-position: center;
+  background-color: var(--track-asphalt); /* fallback while image loads / if missing */
+}
+.cit-e-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(28,31,38,0.65) 0%, rgba(28,31,38,0.60) 100%);
+}
+.cit-e-hero .container {
+  position: relative;
+  z-index: 1;
+}
+.cit-e-hero h1 {
+  color: var(--track-line);
+}
+
+/* icon wrapper in the "how it works" cards */
+.cit-e-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background-color: rgba(244, 196, 48, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+/* dark stat band for "event at a glance" */
+.cit-e-details-band {
+  background-color: var(--track-asphalt);
+}
+
+/* footer */
+.cit-e-footer {
+  background-color: var(--track-asphalt);
+  border-top: 3px solid var(--track-line);
+}
