@@ -18,9 +18,11 @@ The module provided the page skeleton and the database. I built the functionalit
 ## Provided vs. my work
 | Provided by the module | My work |
 |---|---|
-| Page skeleton, `cycling.sql` | Database logic (insert, select, update, delete) |
-| Empty `dbconnect.php` | Login/logout, search pages, club totals and averages |
-| – | Validation, error handling, full visual design |
+| Basic HTML forms and menu pages | Visual design and responsive layout |
+| PHP files with connection code and TODOs | Database logic (insert, select, update, delete) |
+| `cycling.sql` | Login check, sessions and logout |
+| Blank `dbconnect.php` | Search results, club totals and averages |
+| | Validation and error handling |
 
 ## Tech
 HTML5, CSS3, Bootstrap 5, PHP, MySQL. Custom dark "track and scoreboard" theme, responsive layout.
